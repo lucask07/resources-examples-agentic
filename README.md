@@ -1,4 +1,4 @@
-# resources-examples-agentic
+This README lists a few resources for learning agentic AI. 
 
 ### Useful blogs 
 
